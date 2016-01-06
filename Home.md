@@ -11,9 +11,9 @@ In 'Airscort' we're developing revolutionary applications for commercial drone t
 
 Our goal is to create an autonomous drone. Therefore the drone must be able to detect obstacles within its path and avoid them. In addition, we want to provide the user longer experience with the drone (Duo to very short battery life - around 15 to 20 minutes tops). We'll make that a reality by writing a software that would be able to switch automatically and autonomously between two drones whenever a drone detects it is low on battery power.
 
-#### [Progression Diary](https://github.com/adiGr/FinalProjectDrone/wiki/Progression-Diary)
-#### [The Problem](https://github.com/adiGr/FinalProjectDrone/wiki/The-Problem)
-#### [Solution Description](https://github.com/adiGr/FinalProjectDrone/wiki/Solution-Description)
-#### [System Diagrams](https://github.com/adiGr/FinalProjectDrone/wiki/System-Diagrams)
-#### [Demands & Risks](https://github.com/adiGr/FinalProjectDrone/wiki/Demands-&-Risks)
-#### [Schedule](https://github.com/adiGr/FinalProjectDrone/wiki/Schedule)
+#### [Progression Diary](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Progression-Diary)
+#### [The Problem](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Problem-Description)
+#### [Solution Description](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Solution-Description)
+#### [System Diagrams](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/System-Diagrams)
+#### [Demands & Risks](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Risks-&-Demands)
+#### [Schedule](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Schedule)
