@@ -25,3 +25,4 @@
 |**10**| Severe damage to the drone | 3/5 | Conducting simulations and experiments before getting to real-time experiments with the drone |
 |**11**| Working overlaps in staff | 2/5 | Give each one of us different defined tasks for more efficient work within the crew |
 |**12**| Sensors arrival is delayed | 4/5 | Writing the code using other much more simpler sensors and adjusting the algorithm when receiving them. |
+|**13**| Edison & Pixhawk not cooperating | 3/5 | Checking the cable, consult with other people, further research. |
