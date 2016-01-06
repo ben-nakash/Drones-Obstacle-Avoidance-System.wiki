@@ -7,7 +7,7 @@ It's been a little while since the last update so i'll sum it all up:
 
 **1.** We purchased a Lidar-Lite 2 distance sensor, and working on connecting it to the Pixhawk. In order to connect it we need to weld a few capacitors and attach to it an I2C connector. Once we get that done we would check the sensor for proper functioning using the Mission Planner software.
 
-**2.** After massive research and many attempts to try and re-program the Pixhawk firmware, we've been told that doing this is very hard and not recommendable at all. Therefor, we try a different approach now. We know that the Pixhawk would be connected to an Intel Edison processor. We've been told that it would be much smarter and simpler (relatively) to program the linux based processor instead of the Pixhawk. So now I (Ben) focus on arranging the working environment for programming the Intel Edison processor, and searching for code examples.
+**2.** After massive research and many attempts to try and re-program the Pixhawk firmware, we've been told that doing this is very hard and not recommended at all. Therefor, we try a different approach now. We know that the Pixhawk would be connected to an Intel Edison processor. We've been told that it would be much smarter and simpler (relatively) to program the linux based processor instead of the Pixhawk. So now I (Ben) focus on arranging the working environment for programming the Intel Edison processor, and searching for code examples.
 
 ****************************************
 ### Update 20/11/15:
