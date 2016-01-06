@@ -1,7 +1,26 @@
 ***
 ## This page will be updated according to our progress in developing this project throughout the year and until it's finished.
 ***
+### Update 02/01/16:
+In this point I can already start seeing how the whole system would look like more or less. The Intel Edison processor sits on an Arduino board. This board would be connected to the both to the Pixhawk via its Telem2 connector and to the Lidar-Lite 2 sensor we've got. I'll get the sensors measurements via the arduino board, and put the obstacles avoidance algorithms within the Edison chip. There it would analyze there data from the sensor, and send flight commands to the Pixhawk in order to fix its course.
 
+As I said in the previous update, I focused on arranging the working environment in order to be able to work with the Edison processor. So I've done several things:
+
+**1.** **Updated the Edison firmware successfully to 'Ubilinux'.**
+The Intel Edison processor runs full linux OS in it. The factory settings from Intel brought it to us with a unix version named 'Yocto'. This type of linux is not debian based, and therefore very hard to work with to people who's not very familiar with unix environment.
+After some researched I found that there's another linux distribution called 'Ubilinux' that is actually dedicated to be burned into the Edison board. The difference between 'Ubilinux' and 'Yocto' is that 'Ubilinux' is debian based. This gives us much more freedom, since we can install packages using the simple command of 'apt-get install'.
+
+**2.** **Connected the Edison to a local WiFi network.**
+As I previously said, the Edison runs full linux OS and this is why this processor is so versatile. We're going to give the Pixhawk flight commands using software that would run on the Edison. This means that I need to install already existing software on the Edison, and in addition I need to insert it a few Git repositories for these programs to work with. In order to do so I had to connect the Edison to the WiFi network. I did that by adding the network's SSID & Password to the file '/etc/network/interfaces' using the nano text editor (Linux shell editor).
+
+**3.** **Preparing the Edison-To-Pixhawk connector.**
+At this point, I already installed all the needed packages and software upon the Edison. The next step is to connect the Edison to the Pixhawk and run a test script to check they're working appropriate.
+
+The Pixhawk has two different connections we can work with - TELEM2 and SERIAL4. I prefer using the TELEM2 connector because if would use this one then we only need to change the definition of one parameter (in the SERIAL4 we would have to change several Mavlink commands, and it might cause some trouble since i'm still not too familiar with Mavlink).
+The TELEM2 connection require a DF13-6 Pin connector. The best way to connect the Edison to the Pixhawk is by UART-to-UART. In this method we take advantage of the UART connector we already have on the arduino board that the Edison is fixed upon.
+**PAY ATTENTION THAT THE UART CONNECTOR IN THE ARDUINO BOARD WORKS WITH 3.3V, OTHERWISE WE NEED TO ADD A VOLTAGE-SHIFTER ** 
+
+****************************************
 ### Update 02/01/16:
 It's been a little while since the last update so i'll sum it all up:
 
