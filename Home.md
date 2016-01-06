@@ -15,5 +15,6 @@ My goal is to create a system that detects obstacles and avoid them in order to 
 #### [The Problem](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Problem-Description)
 #### [Solution Description](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Solution-Description)
 #### [System Diagrams](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/System-Diagrams)
+#### [Obstacle Avoidance] (https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Obstacles-Avoidance)
 #### [Demands & Risks](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Risks-&-Demands)
 #### [Schedule](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/wiki/Schedule)
