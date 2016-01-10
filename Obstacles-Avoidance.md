@@ -21,4 +21,4 @@ But in approach we're not necessarily going to goal, and not necessarily avoidin
 
 At the moment, I believe that the combined behavior is the best approach to go with our drone. But it might change in further research.
 
-You can find a basic algorithm for obstacle avoidance (first sketch) by clicking ![this](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/blob/master/Basic%20Obstacle%20Avoidance%20Algorithm.txt)
+You can find a basic algorithm for obstacle avoidance (first sketch) by clicking [this](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/blob/master/Basic%20Obstacle%20Avoidance%20Algorithm.txt)
