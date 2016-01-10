@@ -16,4 +16,3 @@
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/2232_zps36wpuavs.jpg)
 ###Basic Algorithm's Flow Chart
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/Presentation1_zpsldrzfpjz.jpg)
-***
