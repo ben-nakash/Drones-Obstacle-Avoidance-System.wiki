@@ -60,6 +60,7 @@ The work principle of ultrasonic sensors goes like this - it can identify object
 * Cost - more expensive.
 * There may be measurement errors if we encounter a material that absorb sounds - which could be particularly problematic in a snowy environment.
 * There may be measurement errors caused by weather.
+
 ***
 
 ### Laser Sensors
