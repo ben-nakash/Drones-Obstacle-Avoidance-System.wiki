@@ -9,6 +9,6 @@ At the moment we only got very general diagrams of the project. Later on we will
 ## Drone's obstacle Avoidance system
 ###Basic work principle 
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/2232_zps36wpuavs.jpg)
-###Basic Algorithms Flow Chart
+###Basic Algorithm's Flow Chart
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/Presentation1_zpsldrzfpjz.jpg)
 ***
