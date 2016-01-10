@@ -60,3 +60,21 @@ The work principle of ultrasonic sensors goes like this - it can identify object
 * Cost - more expensive.
 * There may be measurement errors if we encounter a material that absorb sounds - which could be particularly problematic in a snowy environment.
 * There may be measurement errors caused by weather.
+***
+
+### Laser Sensors
+The operation principle of laser sensors goes like this:  It measures the distance to the object using a laser beam and able to calculate the distance to it by measuring the time it takes to the laser beam to reach the object and back.
+
+The sensor accuracy is measured by the length of the laser beam and by the speed of the receiver which receives it.
+a sensor with short pulse and fast receiver can be extremly accurate (to millimeters).
+
+Despite that the laser beam is very narrow, when it spread for long distances the laser spot is expanding as a result of the divergence of the beam. Some effects of weather (as Sintiltzih) can also cause distortions and errors in measurement.
+
+#### Pros:
+* Very accurate
+* Works for large distances
+* Within our budget.
+
+#### Cons:
+* Very narrow scanning radius (direct laser beam).
+* Can be very expensive - depends on the needed distance.
