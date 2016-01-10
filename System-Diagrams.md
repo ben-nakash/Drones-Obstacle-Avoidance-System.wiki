@@ -6,6 +6,9 @@
 ## First class diagram for sensors measurements analyzing:
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/ClassDiagram1_zpsekv5cluh.png)
 ***
+## Class diagram of the whole system (10/01/2016):
+![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/Main_zpsm2xhgc8k.jpg)
+***
 ## Drone's obstacle Avoidance system
 ###Basic work principle 
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/2232_zps36wpuavs.jpg)
