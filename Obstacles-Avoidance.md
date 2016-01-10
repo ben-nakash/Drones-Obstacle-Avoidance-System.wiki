@@ -20,3 +20,5 @@ But if we look from the performance point of view, then the hard switches are le
 But in approach we're not necessarily going to goal, and not necessarily avoiding obstacles, so this method is harder to analyze.
 
 At the moment, I believe that the combined behavior is the best approach to go with our drone. But it might change in further research.
+
+You can find a basic algorithm for obstacle avoidance (first sketch) by clicking ![this](https://github.com/ben-nakash/Drones-Obstacle-Avoidance-System/blob/master/Basic%20Obstacle%20Avoidance%20Algorithm.txt)
