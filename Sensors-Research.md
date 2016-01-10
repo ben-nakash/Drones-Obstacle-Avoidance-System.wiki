@@ -49,3 +49,14 @@ Infrared sensors are divided into several categories depending on their output. 
 ***
 
 ### Ultrasonic Sensors
+The work principle of ultrasonic sensors goes like this - it can identify objects from a distance by transmitting sound waves of high frequency for a short period of time. The sound waves encounter objects and return to the sensor as an echo. By calculating the time it took to receive the echo the sensor can determine how far the obstacle is.
+
+#### Pros:
+* Works on sound principle - therefore can be used regardless to lighting conditions.
+* High accuracy, regardless to the color of the object.
+* Wider scanning radius (comparing to the IR sensors).
+
+#### Cons:
+* Cost - more expensive.
+* There may be measurement errors if we encounter a material that absorb sounds - which could be particularly problematic in a snowy environment.
+* There may be measurement errors caused by weather.
