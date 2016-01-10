@@ -23,3 +23,29 @@ According to this, the maximum speed that the drone would fly would be 60 Mph, w
 **Update 07/11/15:** After consulting with Yitzhak Tal & Itai Straus we've decided to go for a sensor that would be able to follow only an average skier since this would be only a prototype. The drone would fly in about 30 Kph which is 8 meters per second. Knowing this, I'll demand a sensor with range of approximatly 50-100 meter (would give the drone somewhere around 6-12 seconds to correct it's path and avoid collision).
 
 **Update 10/11/15:** After further research and more consulting, we got to conclusion that an average skier would go ski around 43 Kph which is about 12 meters per second.
+
+***
+
+## Types of sensors, pros & cons
+
+### Infrared Sensors (IR)
+Infrared sensors are divided into several categories depending on their output. We are going to focus in the main 2 of them:
+
+**1.** IR sensor with a binary output: This sensor only notify if he identified an object within its range, but its not capable of calculating the distance to it.
+
+**2.** IR sensor with analog output: This sensor can also provide the distance to the identified obstacle.
+
+#### Pros:
+* Cheap.
+* Small size & weight.
+* Can determine the distance to the identified obstacle.
+
+#### Cons:
+* Can have difficulty to operate in a sunny environment (duo to the sun IR beams).
+* Narrow scanning radius.
+* Relative small range (60-810 cm).
+* The color of the obstacle can impact on the measured distance.
+
+***
+
+### Ultrasonic Sensors
