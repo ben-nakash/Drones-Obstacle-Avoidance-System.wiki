@@ -79,3 +79,8 @@ Despite that the laser beam is very narrow, when it spread for long distances th
 #### Cons:
 * Very narrow scanning radius (direct laser beam).
 * Can be very expensive - depends on the needed distance.
+
+***
+
+## Conclusions:
+After this research and consulting with Yitzhak Tal & Itai Straus we decided to go for the laser sensors duo to reasons I've mentioned on top of this page.
