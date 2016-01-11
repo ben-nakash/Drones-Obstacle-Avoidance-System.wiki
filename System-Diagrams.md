@@ -1,4 +1,6 @@
-
+***
+## Entire System Diagram
+![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/%20_zpsokzhy5wk.png)
 ***
 ## Drone Replacement Sequence diagram:
 ![](http://i1067.photobucket.com/albums/u425/Ben_Nakash/SequenceDiagram1_zpsu99m0cjy.png)
