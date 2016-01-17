@@ -21,11 +21,13 @@ Looking from a user perspective, our demands from our drone and software are:
 
 ## The Problem in terms of Software Engineering 
 
-In this project we will work with a flight controller of type 'Pixhawk'. This controller is based on an open source environment, and we will likely to program in C and C++ languages.  
-There are a few software issues that we need to solve in this project:
+In this project I'll work with a flight controller of type 'Pixhawk'. This controller is based on an open source environment, so I'll probably program in C and C++ languages.  
+There are a few software issues that I need to solve in this project:
 
 **1. Reading data** from the distance sensors in real-time in order to detect obstacles in the drones path. These sensors would be assembled upon the drone, and be connected to the Pixhawk controller.  
 
+**Update 17/01/16:** The sensors would be connected to an Intel Edison processor that lies on an arduino board.
+
 **2. Avoid colliding with an obstacle that has been discovered in the drones path:**  
-we will have to develop a software that would be able to navigate the drone to a safe route in a way that it won't tha same obstacle or another one that may be in his escape route.
-There are already a few obstacle detection algorithms in the market, but they use advanced and expensive technology that is not within our budget limit. And so, we need to develop and modify such algorithm to allow good obstacle detection while fitting our limited budget and hardware.
+I'll have to develop a software that would be able to navigate the drone to a safe route in a way.
+There are already a few obstacle detection algorithms in the market, but they use advanced and expensive technology that is not within our budget limit. And so, I need to develop and modify such algorithm to allow good obstacle detection while fitting to our limited budget and hardware.
