@@ -13,14 +13,9 @@ The distance sensors would be assembled and connected to the drone in order to s
 **3. Obstacled Identifying & Avoidance Software**
 A software we will develop and burn into the Pixhawk controller. The software would get its input from the distance sensors and send the controller movement orders to avoid the identified obstacles.
 
-**4. Drone Synchronization Software**  
-A software we will develop and burn into the Pixhawk controller. This software would get the location of the man it suppose to film from the cloud server in order to replace the other drone on the spot without any data loss.
-At the moment we don't think there's a need to send the location info from the replaced drone to the one replacing him, and that's because we make an assumption that the drone would follow the person in a fixed altitude. Another reason for that is that we don't want to add unnecessary data transfer. 
-
 ***
 
 ## Offered Solution Description
-#### Obstacles Detection & Avoidance:  
 1. Connecting the sensors to the Pixhawk controller via I2C connector. Checking the sensors for proper functioning by moving objects in front of it and checking the received data.
 
 2. Developing first algorithm to identify obstacles and understanding their location compared to the drone.
@@ -31,18 +26,9 @@ At the moment we don't think there's a need to send the location info from the r
 
 5. Conducting more simulations and tests. Checking the algorithm in real-time flight of the drone.
 
-#### Synchronizing Drones in Real-Time:
-1. Checking the transmission channel between the drone and the cloud server and measuring data transfer times for proper functioning.
-
-2. Developing first algorithm to move the drone with the low power battery in a way that the drone coming to replace him won't collide with it.
-
-3. First simulations and tests of the algorithm by printing the location data of both of the drones while simulating a replacement.
-
-4. Debugging, Improvements, more simulations and conducting a full real-time live experiment.
-
 ***
 
-## Description of the tools and IDE's we're going to use
+## Description of the tools and IDE's I might use
 #### Mission Planner:
 With this software we are able to perform several actions with our drone:
 * Giving it coordinates and a mission using Google Maps.
