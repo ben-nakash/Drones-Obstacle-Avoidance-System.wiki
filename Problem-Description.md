@@ -13,8 +13,9 @@ Improving the autonomous flying capabilities of the drone by identifying obstacl
 
 Looking from a user perspective, our demands from our drone and software are:  
 ##### Obstacles Detection & Avoidance
-1. We want that there would be no need to re-calibrate the drone every time it has an obstacle in his path.
-2. The drone would know how to avoid obstacles in a good and efficient way while keep filming and following his target.
+1. There would be no need to re-calibrate the drone every time it has an obstacle in his path.
+2. The drone would be able to detect obstacles in his path using sensors.
+3. The drone would avoid the detected obstacles using an algorithm I'll develop.
 
 ***
 
